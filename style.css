@@ -1,0 +1,110 @@
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f0f8ff;
+}
+
+/* Portada */
+.portada {
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.portada h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.portada p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.portada button {
+  background-color: white;
+  color: #2575fc;
+  border: none;
+  padding: 15px 30px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.portada button:hover {
+  background-color: #e0e0e0;
+}
+
+/* Juegos */
+main {
+  padding: 20px;
+}
+
+section {
+  background: white;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+section button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background-color: #2575fc;
+  color: white;
+}
+
+section button:hover {
+  background-color: #6a11cb;
+}
+
+/* Tic-Tac-Toe */
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+  grid-gap: 5px;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+.cell {
+  width: 80px;
+  height: 80px;
+  background: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 36px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+/* Footer */
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+#botonColor {
+  width: 100px;
+  height: 100px;
+  margin: 20px auto;
+  display: block;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 18px;
+  color: white;
+  font-weight: bold;
+}

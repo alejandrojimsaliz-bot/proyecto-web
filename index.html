@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!-- Portada -->
+<header>
+  <div class="portada">
+    <h1>¡Bienvenido a Mis Mini Juegos!</h1>
+    <p>Juega, diviértete y desafía tus habilidades 🎮</p>
+    <button onclick="scrollToJuegos()">Ir a los juegos</button>
+  </div>
+</header>
+
+<main id="juegos">
+  <!-- Juego 1: Adivina el número -->
+  <section id="juego1">
+    <h2>Juego 1: Adivina el número</h2>
+    <p>Ingresa un número del 1 al 10:</p>
+    <input type="number" id="numeroUsuario1">
+    <button onclick="adivina(1)">Probar</button>
+    <p id="resultado1"></p>
+  </section>
+
+  <!-- Juego 2: Tic-Tac-Toe -->
+  <section id="juego2">
+    <h2>Juego 2: Tic-Tac-Toe</h2>
+    <div id="ticTacToeBoard" class="board">
+      <div class="cell" onclick="ticTacToe(0)"></div>
+      <div class="cell" onclick="ticTacToe(1)"></div>
+      <div class="cell" onclick="ticTacToe(2)"></div>
+      <div class="cell" onclick="ticTacToe(3)"></div>
+      <div class="cell" onclick="ticTacToe(4)"></div>
+      <div class="cell" onclick="ticTacToe(5)"></div>
+      <div class="cell" onclick="ticTacToe(6)"></div>
+      <div class="cell" onclick="ticTacToe(7)"></div>
+      <div class="cell" onclick="ticTacToe(8)"></div>
+    </div>
+    <p id="resultadoTic"></p>
+    <button onclick="reiniciarTicTacToe()">Reiniciar</button>
+  </section>
+
+<section id="juego3">
+  <h2>Juego 3: Click rápido</h2>
+  <p>Haz clic en el botón del color que aparece lo más rápido posible:</p>
+  <button id="botonColor" onclick="clicColor()" style="display:none;"></button>
+  <p>Puntaje: <span id="puntaje">0</span></p>
+  <button onclick="iniciarClickRapido()">Iniciar juego</button>
+  <p id="resultadoClick"></p>
+</section>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
